@@ -1,0 +1,79 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #ffffff;
+    color: #1a1a1a;
+}
+
+.promo-bar {
+    background-color: #000;
+    color: #fff;
+    font-size: 0.8rem;
+    padding: 8px 0;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.navbar {
+    background-color: #ffffff !important;
+    border-bottom: 1px solid #f0f0f0;
+    padding: 15px 0;
+}
+.navbar-brand {
+    color: #000 !important;
+    font-size: 1.5rem;
+    letter-spacing: 2px;
+}
+.nav-link {
+    color: #000 !important;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    margin: 0 10px;
+}
+.nav-link:hover {
+    color: #666 !important;
+}
+
+.product-card {
+    border: none;
+    border-radius: 0;
+    transition: all 0.3s ease;
+}
+.product-card .card-img-top {
+    border-radius: 0;
+    height: 350px;
+    object-fit: cover;
+    transition: opacity 0.3s ease;
+}
+.product-card:hover .card-img-top {
+    opacity: 0.8;
+}
+.product-card .card-body {
+    padding: 15px 0;
+    text-align: center;
+}
+.product-title {
+    font-size: 1rem;
+    font-weight: 400;
+    margin-bottom: 8px;
+}
+.product-price {
+    font-weight: 600;
+    font-size: 1.1rem;
+}
+
+.btn-dark-custom {
+    background-color: #000;
+    color: #fff;
+    border-radius: 0;
+    text-transform: uppercase;
+    font-weight: 600;
+    font-size: 0.85rem;
+    padding: 10px 20px;
+}
+.btn-dark-custom:hover {
+    background-color: #333;
+    color: #fff;
+}
